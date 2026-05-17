@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaynakça</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #F7F5F0;
+    --surface: #FFFFFF;
+    --ink: #1A1814;
+    --muted: #7A7570;
+    --accent: #2D5A3D;
+    --accent-light: #EAF2EC;
+    --border: #E2DDD6;
+    --num: #C8BFB0;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    min-height: 100vh;
+    padding: 2rem 1rem 4rem;
+  }
+
+  header {
+    max-width: 640px;
+    margin: 0 auto 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  header p.label {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  header p.sub {
+    margin-top: 0.5rem;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .list {
+    max-width: 640px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ref {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .ref:active {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-light);
+  }
+
+  @media (hover: hover) {
+    .ref:hover {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+  }
+
+  .num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1rem;
+    color: var(--num);
+    min-width: 22px;
+    padding-top: 1px;
+    user-select: none;
+  }
+
+  .info { flex: 1; min-width: 0; }
+
+  .author {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .doi {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .arrow {
+    color: var(--num);
+    font-size: 16px;
+    padding-top: 2px;
+    flex-shrink: 0;
+    transition: transform 0.15s, color 0.15s;
+  }
+
+  .ref:hover .arrow, .ref:active .arrow {
+    transform: translateX(3px);
+    color: var(--accent);
+  }
+
+  footer {
+    max-width: 640px;
+    margin: 2.5rem auto 0;
+    font-size: 11.5px;
+    color: var(--num);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="label">Kaynakça</p>
+  <h1>Referans Listesi</h1>
+  <p class="sub">13 kaynak · Okumak için üzerine dokunun</p>
+</header>
+
+<div class="list">
+
+  <a class="ref" href="https://doi.org/10.1021/bm060620d" target="_blank" rel="noopener">
+    <span class="num">1</span>
+    <div class="info">
+      <div class="author">Czaja et al. (2007)</div>
+      <div class="doi">doi.org/10.1021/bm060620d</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1016/j.bbapap.2008.11.005" target="_blank" rel="noopener">
+    <span class="num">2</span>
+    <div class="info">
+      <div class="author">Delcour (2009)</div>
+      <div class="doi">doi.org/10.1016/j.bbapap.2008.11.005</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1016/j.carbpol.2012.10.071" target="_blank" rel="noopener">
+    <span class="num">3</span>
+    <div class="info">
+      <div class="author">Fu &amp; Yang (2013)</div>
+      <div class="doi">doi.org/10.1016/j.carbpol.2012.10.071</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.5281/zenodo.2576764" target="_blank" rel="noopener">
+    <span class="num">4</span>
+    <div class="info">
+      <div class="author">Ghendov-Moşanu et al. (2018)</div>
+      <div class="doi">doi.org/10.5281/zenodo.2576764</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1007/s10965-020-02328-6" target="_blank" rel="noopener">
+    <span class="num">5</span>
+    <div class="info">
+      <div class="author">Indriyati et al. (2021)</div>
+      <div class="doi">doi.org/10.1007/s10965-020-02328-6</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1128/AAC.01882-16" target="_blank" rel="noopener">
+    <span class="num">6</span>
+    <div class="info">
+      <div class="author">Krishnamoorthy et al. (2016)</div>
+      <div class="doi">doi.org/10.1128/AAC.01882-16</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1007/s00289-015-1407-3" target="_blank" rel="noopener">
+    <span class="num">7</span>
+    <div class="info">
+      <div class="author">Kucińska-Lipka &amp; Janik (2015)</div>
+      <div class="doi">doi.org/10.1007/s00289-015-1407-3</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1016/S1381-5148(00)00038-9" target="_blank" rel="noopener">
+    <span class="num">8</span>
+    <div class="info">
+      <div class="author">Kumar (2000)</div>
+      <div class="doi">doi.org/10.1016/S1381-5148(00)00038-9</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1128/MMBR.66.3.506-577.2002" target="_blank" rel="noopener">
+    <span class="num">9</span>
+    <div class="info">
+      <div class="author">Lynd et al. (2002)</div>
+      <div class="doi">doi.org/10.1128/MMBR.66.3.506-577.2002</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.3390/microbiolres16010026" target="_blank" rel="noopener">
+    <span class="num">10</span>
+    <div class="info">
+      <div class="author">Maželienė et al. (2025)</div>
+      <div class="doi">doi.org/10.3390/microbiolres16010026</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1016/j.carbpol.2013.08.018" target="_blank" rel="noopener">
+    <span class="num">11</span>
+    <div class="info">
+      <div class="author">Shah et al. (2013)</div>
+      <div class="doi">doi.org/10.1016/j.carbpol.2013.08.018</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1007/s10570-019-02755-9" target="_blank" rel="noopener">
+    <span class="num">12</span>
+    <div class="info">
+      <div class="author">Szymańska-Chargot et al. (2019)</div>
+      <div class="doi">doi.org/10.1007/s10570-019-02755-9</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="ref" href="https://doi.org/10.1039/D6MA00003G" target="_blank" rel="noopener">
+    <span class="num">13</span>
+    <div class="info">
+      <div class="author">Ul-Islam et al. (2026)</div>
+      <div class="doi">doi.org/10.1039/D6MA00003G</div>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+</div>
+
+<footer>Her bağlantı ilgili makalenin DOI sayfasına yönlendirir.</footer>
+
+</body>
+</html>
